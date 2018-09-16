@@ -25,4 +25,6 @@ Generally speaking, Ambassador's plugin system is designed to accomplish what ex
 
 ### How can I make Ambassador auto-identify with nickname services when I connect to a server?
 
-First, use `/identify` to identify with the server as your nickname. Enter your password into the dialog box, and when asked if you want to save the password, click "Yes". This will save your password in the password manager. Next, open the preferences for your server. On the Lists tab, add `/identify` to the Auto-perform group. Now, when you connect to this server again, Ambassador will automatically run the `/identify` command with the password you saved.
+First, use `/identify` to identify with the server using your current nickname. Enter your password into the dialog box, and when asked if you want to save the password, click "Yes". This will save the password in the password manager as a nickserv password for that nickname. 
+
+Next, open the preferences for your server. On the Lists tab, add `/identify` to the Auto-perform group. Now, when you connect to this server again, assuming you are using the same nickname, Ambassador will automatically run the `/identify` command with the password you saved.
