@@ -75,8 +75,8 @@
   for details.
 
 + You can manually bookmark an IRC channel by creating a new `irc://` bookmark
-  in your browser. For example, to bookmark the `#palemoon` channel, create a
-  new bookmark and enter `irc://chat.freenode.net/palemoon`.
+  in your browser. For example, to bookmark the `#ambassador` channel, create a
+  new bookmark and enter `irc://chat.freenode.net/ambassador`.
 
 + `irc://` urls work from normal web pages as well.  You can link to your
   IRC channel from you home page.  See
