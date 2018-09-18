@@ -67,7 +67,7 @@
 + The input area can be switched to multiline mode by pressing `[CTRL]+[UP]`.
   Press `[CTRL]+[ENTER]` to sent the text to the server.  In multiline mode, 
   the text you type not scanned for commands, so stray / characters will not
-  affect your post.  To return to single line mode, press `[CRTL]+[DOWN]`.
+  affect your post.  To return to single line mode, press `[CTRL]+[DOWN]`.
 
 + The place where messages appear can be styled to your own taste, if you
   know a little CSS <http://www.htmlhelp.org/reference/css/>.  See the comment
