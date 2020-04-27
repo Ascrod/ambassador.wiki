@@ -7,7 +7,7 @@ Begin by downloading the source code and placing it in a directory named `ambass
 ### Example Windows Mozconfig
 
 ```
-ac_add_options --enable-application=application/ambassador
+ac_add_options --enable-application=ambassador
 ac_add_options --with-pthreads
 ac_add_options --enable-devtools
 ac_add_options --enable-optimize="-O2"
@@ -16,6 +16,7 @@ ac_add_options --disable-debug-symbols
 ac_add_options --disable-strip
 ac_add_options --disable-install-strip
 ac_add_options --disable-tests
+ac_add_options --disable-av1
 ac_add_options --disable-parental-controls
 ac_add_options --disable-accessibility
 ac_add_options --disable-crashreporter
@@ -38,7 +39,7 @@ ac_add_options --disable-gamepad
 ### Example Linux Mozconfig
 
 ```
-ac_add_options --enable-application=application/ambassador
+ac_add_options --enable-application=ambassador
 ac_add_options --x-libraries=/usr/lib
 ac_add_options --with-pthreads
 ac_add_options --enable-devtools
@@ -49,6 +50,7 @@ ac_add_options --disable-debug-symbols
 ac_add_options --enable-strip
 ac_add_options --enable-install-strip
 ac_add_options --disable-tests
+ac_add_options --disable-av1
 ac_add_options --disable-parental-controls
 ac_add_options --disable-accessibility
 ac_add_options --disable-crashreporter
