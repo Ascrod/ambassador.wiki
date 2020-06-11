@@ -2,7 +2,7 @@
 
 Ambassador runs on top of the Unified XUL Platform. Please refer to the [Pale Moon Developer Site](http://developer.palemoon.org/Main_Page) for build requirements and detailed instructions on how to get started with building Pale Moon and other applications on UXP. If you can build Pale Moon or Basilisk, you can build Ambassador.
 
-Begin by downloading the source code and placing it in a directory named `ambassador` under the `application` directory of the UXP source tree. Then create a mozconfig file using one of the examples below. Finally, use `mach` to build and run the application.
+Begin by downloading the source code and initializing the `platform` submodule. Then create a mozconfig file using one of the examples below. Finally, use `mach` to build and run the application.
 
 ### Example Windows Mozconfig
 
