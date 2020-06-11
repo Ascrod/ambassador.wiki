@@ -10,7 +10,7 @@ Begin by downloading the source code and placing it in a directory named `ambass
 ac_add_options --enable-application=ambassador
 ac_add_options --with-pthreads
 ac_add_options --enable-devtools
-ac_add_options --enable-optimize="-O2"
+ac_add_options --enable-optimize="-O2 -GS-"
 ac_add_options --enable-jemalloc
 ac_add_options --disable-debug-symbols
 ac_add_options --disable-strip
@@ -40,12 +40,13 @@ ac_add_options --disable-gamepad
 
 ```
 ac_add_options --enable-application=ambassador
-ac_add_options --x-libraries=/usr/lib
+ac_add_options --x-libraries=/usr/lib64
 ac_add_options --with-pthreads
 ac_add_options --enable-devtools
-ac_add_options --enable-optimize="-O2"
+ac_add_options --enable-optimize="-O2 -w"
 ac_add_options --enable-jemalloc
 ac_add_options --enable-default-toolkit=cairo-gtk3
+export MOZ_PKG_SPECIAL=gtk3
 ac_add_options --disable-debug-symbols
 ac_add_options --enable-strip
 ac_add_options --enable-install-strip
