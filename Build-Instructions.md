@@ -61,3 +61,39 @@ ac_add_options --disable-webrtc
 ac_add_options --disable-gamepad
 ac_add_options --disable-necko-wifi
 ```
+
+### Example SunOS Mozconfig
+
+```
+ac_add_options --enable-application=ambassador
+ac_add_options --x-libraries=/usr/lib64
+ac_add_options --libdir=/usr/lib/amd64
+ac_add_options --with-pthreads
+ac_add_options --enable-devtools
+ac_add_options --enable-optimize="-O2 -w"
+ac_add_options --enable-jemalloc
+ac_add_options --enable-default-toolkit=cairo-gtk3
+export MOZ_PKG_SPECIAL=gtk3
+ac_add_options --disable-debug-symbols
+ac_add_options --enable-strip
+ac_add_options --enable-install-strip
+ac_add_options --disable-tests
+ac_add_options --disable-av1
+ac_add_options --disable-parental-controls
+ac_add_options --disable-accessibility
+ac_add_options --disable-crashreporter
+ac_add_options --disable-updater
+ac_add_options --disable-eme
+ac_add_options --disable-webrtc
+ac_add_options --disable-gamepad
+ac_add_options --disable-necko-wifi
+
+ac_add_options --target=x86_64-pc-solaris2.11
+ac_add_optoins --host=x86_64-pc-solaris2.11
+ac_add_options --with-toolchain-prefix=g
+
+export PKG_CONFIG_PATH=/usr/lib/amd64/pkgconfig
+
+#Uncomment the line below if building for Illumos-based systems
+#export MOZ_PKG_SPECIAL=illumos
+```
